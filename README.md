@@ -1,13 +1,22 @@
-My First Project 🚀
+# 👋 Hi there, I'm Vionah!  
 
-This is a beginner-friendly project where I’m learning how to code and use GitHub.
+Welcome to my GitHub profile!  
+I'm passionate about learning, building, and sharing projects as I grow in software development.  
 
-📌 About the Project
+---
 
-This project is a simple app that prints "Hello, World!" and helps me practice:
+## 🚀 About Me  
+- 🌱 Currently learning: **Python, JavaScript, HTML/CSS**  
+- 🎯 Goals: Build web apps, strengthen data structures & algorithms, and contribute to open source  
+- 💻 Working on: Setting up my profile README & personal projects  
+- 📫 Reach me at: **vionahwahu@gmail.com**  
 
-Git & GitHub basics
+---
 
-Writing clean code
+## 🛠️ Technologies & Tools  
+- **Languages:** Python, JavaScript, HTML, CSS  
+- **Tools & Platforms:** Git, GitHub, VS Code  
 
-Creating a README
+---
+
+✨ *Thanks for stopping by my profile! Feel free to connect or check out my projects.*
